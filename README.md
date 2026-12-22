@@ -1,82 +1,129 @@
-# Hi there, I'm Manoj Kumar 👋
+Hi there 👋, I'm Manoj Kumar
+Software Test Engineer | QA Automation Engineer | Playwright Automation
+I'm a passionate Software Test Engineer with experience in Manual Testing, API Testing, and Test Automation. Currently working at NCR Atleos, where I contribute to delivering high-quality software solutions in the financial and ATM domain.
+🔍 I enjoy finding defects before customers do and building reliable automated test frameworks that improve product quality and release confidence.
 
-**Software Test Engineer | QA Automation Engineer | Claims Testing Specialist**
+![Playwright](https://img.shields.io/badge/Playwright-Automation-green)6![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript)7![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript)8![Postman](https://img.shields.io/badge/Postman-API%20Testing-orange)9![GitHub](https://img.shields.io/badge/GitHub-Collaboration-black)
 
-I am a QA professional focused on delivering reliable financial and claims-based applications through manual testing, automation, API validation, database verification, and AI-assisted quality engineering.
+🚀 About Me
 
-## 👨‍💻 About Me
+💼 Software Test Engineer at NCR Atleos
+🌍 Based in India and open to relocation worldwide
+🎯 Focused on QA Automation, API Testing, and CI/CD practices
+📚 Continuously learning modern test automation tools and frameworks
+🤝 Interested in collaborating on open-source QA and automation projects
+🚀 Aspiring to grow into an SDET/Automation Test Architect
 
-- Software Test Engineer at NCR Atleos
-- Experienced in end-to-end testing of business-critical claims applications
-- Skilled in Playwright, TypeScript, JavaScript, Postman, Jira, Git, and GitHub
-- Interested in AI-powered test automation and modern SDET practices
-- Based in India and open to worldwide relocation
+🏢 Current Company: Kroll
 
-## 🏢 Project Experience
+📋 Kroll Project Experience
 
-### Kroll KSA Project
-
+Kroll KSA Project
 - Claims processing application testing
-- Complete claim regression testing
-- Form validation and field-level verification
-- End-to-end claim workflow validation
-- Defect analysis and requirement traceability
+- Complete claims regression testing
+- Claims workflow and form validation
+- Field-level validation and business-rule verification
 
-### CAS Application
-
+CAS Application
 - Claims processing system validation
-- Functional, regression, and smoke testing
-- Validation of claim forms and business rules
-- API integration and database validation
-- Test case design, execution, and defect reporting
+- Functional and regression testing
+- Claims form validation and end-to-end workflow testing
+- API and database validation
 
-## 🧪 Testing Expertise
+🛠️ Technical Skills
+Testing
 
-- Complete claims regression and end-to-end testing
-- Manual, functional, integration, smoke, and sanity testing
-- Form validation and business-rule verification
-- Playwright automation framework development
-- Cross-browser and responsive UI testing
-- API testing and REST API validation
-- Database testing and MySQL query verification
-- AI-assisted test generation and automation
-- Defect lifecycle management and test reporting
+Manual Testing
+Functional Testing
+Regression Testing
+Complete Claims Regression Testing
+Claims Processing and Form Validation
+Smoke Testing
+Sanity Testing
+Integration Testing
+End-to-End Testing
+User Acceptance Testing (UAT)
 
-## 🛠️ Tech Stack
+Test Automation
 
-![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=playwright&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+Playwright
+TypeScript
+JavaScript
+Data-Driven Testing
+Cross-Browser Testing
+UI Automation Framework Design
+AI-Assisted Test Automation
 
-## 🎯 Core Skills
+API Testing
 
-```text
-Test Planning              API & Database Testing
-Test Case Design           MySQL Validation
-Claims Regression          REST API Testing
-Form Validation            Defect Analysis
-Playwright Automation      CI/CD & GitHub Actions
-AI-Assisted Testing        Agile & Scrum
-```
+Postman
+REST APIs
+API Validation
+Request & Response Verification
+Authentication Testing
+JSON Schema Validation
 
-## 📈 Current Learning
+Database Testing
 
-- Advanced Playwright automation frameworks
-- AI-powered test generation and quality engineering
-- API automation and contract testing
-- GitHub Actions CI/CD pipelines
-- AWS and DevOps fundamentals
+MySQL
+Database Validation
+Data Verification
 
-## 🌟 Professional Goal
+Web Technologies
 
-To build dependable quality engineering solutions for complex business applications while growing toward an SDET and Automation Test Architect role.
+HTML
+CSS
+JavaScript
+HTTP/HTTPS Protocols
 
-## 📫 Connect With Me
+Version Control & Collaboration
 
-- Email: [Manojbmk66@gmail.com](mailto:Manojbmk66@gmail.com)
-- GitHub: [github.com/Manojrepo](https://github.com/Manojrepo)
+Git
+GitHub
+Pull Requests
+Code Reviews
+Branch Management
+
+CI/CD & DevOps
+
+GitHub Actions
+Continuous Integration
+Continuous Deployment
+Automated Test Execution
+
+Defect Management
+
+Jira
+Bug Tracking
+Test Documentation
+Defect Lifecycle Management
+
+
+🎯 Core Competencies
+✅ Test Planning & Execution
+✅ Test Case Design
+✅ Defect Identification & Reporting
+✅ Automation Framework Development
+✅ API Validation & Automation
+✅ Database Testing with MySQL
+✅ Agile & Scrum Methodologies
+✅ Root Cause Analysis
+✅ Quality Assurance Best Practices
+
+📈 Current Learning
+
+Advanced Playwright Framework Development
+CI/CD Pipeline Implementation
+GitHub Actions Automation
+API Automation Frameworks
+Cloud Technologies
+AWS & DevOps Fundamentals
+
+
+🌟 Professional Goal
+To leverage my expertise in software testing, automation, and quality engineering to build reliable digital products while continuously expanding my skills in automation frameworks, DevOps, and cloud technologies.
+
+📫 Connect With Me
+
+Email: Manojbmk66@gmail.com
+GitHub: https://github.com/Manojrepo
